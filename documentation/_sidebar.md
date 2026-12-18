@@ -19,5 +19,5 @@
     - [Changelog](/JvmSDK/CHANGELOG.md)
 
 - API Docs
-	- <a href="https://api.sdk.devel.adswizz.com/jvmSDK/index.html" target="_blank" rel="noopener" title="API Docs"><img src="/img/doc.text.png" data-origin="img/doc.text.png" alt="Code" style="text-color:red"> API Docs</a>
+    - [<img src="/img/doc.text.png" alt="Code"> API Docs](/JvmSDK/api/index.html ':ignore :target=_self')
 

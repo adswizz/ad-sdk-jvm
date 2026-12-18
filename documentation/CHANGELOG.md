@@ -33,11 +33,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.8.0] - 2026-06-23
 ### Added
-- Added new `AdswizzHttpConfig` class used to pass HTTP configuration options to `AdRequestConnection` and `AdswizzTrackingEngine`. This class can be used to configure timeouts, headers, redirects and cookie policies, for more details please visit the updated [API docs](https://api.sdk.adswizz.com/jvmSDK/index.html) page.
+- Added new `AdswizzHttpConfig` class used to pass HTTP configuration options to `AdRequestConnection` and `AdswizzTrackingEngine`. This class can be used to configure timeouts, headers, redirects and cookie policies, for more details please visit the updated [API docs](/JvmSDK/api/index.html) page.
 - Added new methods:
   - `AdRequestConnection.setAdswizzHttpConfig(adswizzHttpConfig: AdswizzHttpConfig)` used to pass AdswizzHttpConfig instance to the Ad Request sent to the Ad Server.
   - `AdswizzTrackingEngine.Builder.withHttpConfig(adswizzHttpConfig: AdswizzHttpConfig)` used to pass AdswizzHttpConfig instance to the tracking requests.
-- Added java doc for `AdswizzTrackingEngine` and `AdswizzTrackingEngine.Builder`, for more details please visit the updated [API docs](https://api.sdk.adswizz.com/jvmSDK/index.html) page.
+- Added java doc for `AdswizzTrackingEngine` and `AdswizzTrackingEngine.Builder`, for more details please visit the updated [API docs](/JvmSDK/api/index.html) page.
 
 ### Changed
 - Removed the `setTimeout(timeout: Duration)` in `AdRequestConnection` in favor of `setAdswizzHttpConfig(adswizzHttpConfig: AdswizzHttpConfig)`
